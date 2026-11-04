@@ -1,0 +1,52 @@
+# FPGA / simulation output
+**/impl/
+**/work/
+**/db/
+**/incremental_db/
+*.gprj.user
+*.fs
+*.bin
+*.bit
+*.rpt
+*.log
+*.vcd
+*.fst
+*.wlf
+transcript
+vsim.wlf
+# Recordings / audio / bulky archives
+*.wav
+*.m4a
+*.flac
+*.mp3
+*.aac
+*.ogg
+*.pcm
+*.mp4
+*.zip
+*.7z
+*.rar
+recordings/
+private/
+downloads/
+models/
+Dexed/
+# Local settings / secrets
+.claude/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+*token*
+# Python / OS / editor cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

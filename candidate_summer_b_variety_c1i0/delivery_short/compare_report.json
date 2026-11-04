@@ -1,0 +1,6 @@
+{
+  "chord_ok": true,
+  "acc_ok": true,
+  "diagnosis": "LUT-exp + original score terms: performance events match gold",
+  "earliest_fix": "none — restored original decide terms; slim support/key/voice was rule change"
+}

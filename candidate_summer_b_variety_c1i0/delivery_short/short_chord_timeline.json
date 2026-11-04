@@ -1,0 +1,233 @@
+[
+  {
+    "t": 750.0,
+    "symbol": "A",
+    "pcs": [
+      9,
+      1,
+      4
+    ],
+    "root": 9,
+    "quality": "",
+    "bass": 57
+  },
+  {
+    "t": 1250.0,
+    "symbol": "Am",
+    "pcs": [
+      9,
+      0,
+      4
+    ],
+    "root": 9,
+    "quality": "m",
+    "bass": 57
+  },
+  {
+    "t": 1750.0,
+    "symbol": "C",
+    "pcs": [
+      0,
+      4,
+      7
+    ],
+    "root": 0,
+    "quality": "",
+    "bass": 48
+  },
+  {
+    "t": 2000.0,
+    "symbol": "Dsus4",
+    "pcs": [
+      2,
+      7,
+      9
+    ],
+    "root": 2,
+    "quality": "sus4",
+    "bass": 50
+  },
+  {
+    "t": 2250.0,
+    "symbol": "G",
+    "pcs": [
+      7,
+      11,
+      2
+    ],
+    "root": 7,
+    "quality": "",
+    "bass": 55
+  },
+  {
+    "t": 2500.0,
+    "symbol": "Em7",
+    "pcs": [
+      4,
+      7,
+      11,
+      2
+    ],
+    "root": 4,
+    "quality": "m7",
+    "bass": 52
+  },
+  {
+    "t": 3000.0,
+    "symbol": "C",
+    "pcs": [
+      0,
+      4,
+      7
+    ],
+    "root": 0,
+    "quality": "",
+    "bass": 48
+  },
+  {
+    "t": 5500.0,
+    "symbol": "Am",
+    "pcs": [
+      9,
+      0,
+      4
+    ],
+    "root": 9,
+    "quality": "m",
+    "bass": 57
+  },
+  {
+    "t": 5750.0,
+    "symbol": "C",
+    "pcs": [
+      0,
+      4,
+      7
+    ],
+    "root": 0,
+    "quality": "",
+    "bass": 48
+  },
+  {
+    "t": 6000.0,
+    "symbol": "Gsus4",
+    "pcs": [
+      7,
+      0,
+      2
+    ],
+    "root": 7,
+    "quality": "sus4",
+    "bass": 55
+  },
+  {
+    "t": 6500.0,
+    "symbol": "Em7",
+    "pcs": [
+      4,
+      7,
+      11,
+      2
+    ],
+    "root": 4,
+    "quality": "m7",
+    "bass": 52
+  },
+  {
+    "t": 7000.0,
+    "symbol": "C",
+    "pcs": [
+      0,
+      4,
+      7
+    ],
+    "root": 0,
+    "quality": "",
+    "bass": 48
+  },
+  {
+    "t": 9500.0,
+    "symbol": "Am",
+    "pcs": [
+      9,
+      0,
+      4
+    ],
+    "root": 9,
+    "quality": "m",
+    "bass": 57
+  },
+  {
+    "t": 9750.0,
+    "symbol": "C",
+    "pcs": [
+      0,
+      4,
+      7
+    ],
+    "root": 0,
+    "quality": "",
+    "bass": 48
+  },
+  {
+    "t": 10000.0,
+    "symbol": "Gsus4",
+    "pcs": [
+      7,
+      0,
+      2
+    ],
+    "root": 7,
+    "quality": "sus4",
+    "bass": 55
+  },
+  {
+    "t": 10500.0,
+    "symbol": "Em7",
+    "pcs": [
+      4,
+      7,
+      11,
+      2
+    ],
+    "root": 4,
+    "quality": "m7",
+    "bass": 52
+  },
+  {
+    "t": 10750.0,
+    "symbol": "Gsus4",
+    "pcs": [
+      7,
+      0,
+      2
+    ],
+    "root": 7,
+    "quality": "sus4",
+    "bass": 55
+  },
+  {
+    "t": 11250.0,
+    "symbol": "C",
+    "pcs": [
+      0,
+      4,
+      7
+    ],
+    "root": 0,
+    "quality": "",
+    "bass": 48
+  },
+  {
+    "t": 11500.0,
+    "symbol": "Am",
+    "pcs": [
+      9,
+      0,
+      4
+    ],
+    "root": 9,
+    "quality": "m",
+    "bass": 57
+  }
+]

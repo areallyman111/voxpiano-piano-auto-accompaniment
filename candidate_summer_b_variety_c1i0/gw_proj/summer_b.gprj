@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5AT-60B" pn="GW5AT-LV60PG484AC1/I0">gw5at60b-002</Device>
+    <FileList>
+        <File path="ip/gowin_adc.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/divider_u32.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/voice_pitch_tracker.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/phase_note_quantizer.v" type="file.verilog" enable="1"/>
+        <File path="rtl_diag/stable_note_events_observed.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/melody_event_router_soft.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/midi_phase_lut.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/piano_measured_rom.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/articulation_retune_adapter.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/repeat_phase_pull.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/voice_piano_demo4.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/mic_adc_frontend.v" type="file.verilog" enable="1"/>
+        <File path="rtl_shared/audio_right16.v" type="file.verilog" enable="1"/>
+        <File path="rtl_harm/harm_event_fifo.v" type="file.verilog" enable="1"/>
+        <File path="rtl_b/b_harmony_soft.v" type="file.verilog" enable="1"/>
+        <File path="rtl_b/b_variety_decide.v" type="file.verilog" enable="1"/>
+        <File path="rtl_b/b_variety_engine.v" type="file.verilog" enable="1"/>
+        <File path="rtl_b/b_acc_one_driver.v" type="file.verilog" enable="1"/>
+        <File path="rtl_diag/top_causal_summer_b.v" type="file.verilog" enable="1"/>
+        <File path="onset_diag_v3.cst" type="file.cst" enable="1"/>
+        <File path="onset_diag_v3.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>
